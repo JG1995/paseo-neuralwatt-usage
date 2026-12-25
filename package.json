@@ -1,0 +1,27 @@
+{
+  "name": "paseo-neuralwatt-usage",
+  "version": "0.1.0",
+  "description": "Neuralwatt usage source plugin for Paseo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JG1995/paseo-neuralwatt-usage.git"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "icon.svg",
+    "index.server.ts",
+    "server/",
+    "shared/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.22.4",
+    "@types/node": "^20.9.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

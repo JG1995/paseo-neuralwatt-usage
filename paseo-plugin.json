@@ -1,0 +1,8 @@
+{
+  "id": "neuralwatt-usage-source",
+  "name": "Neuralwatt Usage",
+  "description": "Shows your Neuralwatt credit balance, daily free energy and plan quota in Paseo usage reports and the sidebar meter.",
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
