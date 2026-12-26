@@ -1,6 +1,10 @@
 # Paseo Neuralwatt Usage
 
-Paseo usage-source plugin for [Neuralwatt](https://neuralwatt.com). It adds your Neuralwatt account to Paseo's native Usage view, `paseo usage` and the sidebar meter.
+[![Paseo plugin listing](https://img.shields.io/badge/Paseo%20plugin-listed-2ea44f)](https://paseo.sh/plugins/jg1995/neuralwatt-usage)
+
+A published Paseo plugin that adds your [Neuralwatt](https://neuralwatt.com) account to Paseo's native Usage view, `paseo usage` and the sidebar meter.
+
+Listed in the Paseo plugin registry: [paseo.sh/plugins/jg1995/neuralwatt-usage](https://paseo.sh/plugins/jg1995/neuralwatt-usage)
 
 ## Requirements
 
@@ -13,7 +17,13 @@ A `baseUrl` override in `~/.pi/agent/extensions/neuralwatt.json` is respected wh
 
 ## Install
 
-From Git:
+From the Paseo plugin registry:
+
+```bash
+paseo plugin add jg1995/neuralwatt-usage
+```
+
+Or directly from Git:
 
 ```bash
 paseo plugin install git:JG1995/paseo-neuralwatt-usage
