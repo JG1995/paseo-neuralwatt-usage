@@ -1,6 +1,6 @@
 {
   "name": "paseo-neuralwatt-usage",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Neuralwatt usage source plugin for Paseo",
   "license": "MIT",
   "repository": {
@@ -11,6 +11,7 @@
     "paseo-plugin.json",
     "OVERVIEW.md",
     "icon.svg",
+    "assets/",
     "index.server.ts",
     "server/",
     "shared/"
